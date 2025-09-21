@@ -5,10 +5,17 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "name": "Attach to Chrome",
+            "port": 9222,
+            "request": "attach",
+            "type": "chrome",
+            "webRoot": "${workspaceFolder}"
+        },
+        {
             "type": "chrome",
             "request": "launch",
-            "name": "Open ajjjjjj.html",
-            "file": "c:\\Users\\rahul\\Desktop\\my portfolio\\ajjjjjj.html"
+            "name": "Open index.html",
+            "file": "c:\\Users\\rahul\\Desktop\\my portfolio\\index.html"
         }
     ]
 }
